@@ -1,0 +1,18 @@
+# --- Frontend (Angular) ---
+**/node_modules/
+**/dist/
+.angular/
+.app/
+.editorconfig
+
+# --- Backend (Java Spring Boot) ---
+**/target/
+*.class
+*.jar
+*.war
+
+# --- IDEs and OS ---
+.vscode/
+.idea/
+.DS_Store
+*.log
